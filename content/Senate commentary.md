@@ -1,0 +1,1 @@
+Published on [YouTube](https://youtu.be/3CsRX3j3tLw?si=wl0hpNfjkiSArWPE) on July 28, 2024; Published for the [Academy Journal](https://theacademyjournal.school.blog/2021/07/21/opinion-should-the-senate-be-abolished-and-is-it-possible/) on July 21, 2021.
