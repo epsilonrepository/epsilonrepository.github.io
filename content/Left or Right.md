@@ -6,6 +6,7 @@ type:
 part of:
   - "[[Down to Business]]"
 ---
+
 ### Introduction
 
 We hear about the left and the right all the time in political discourse, but have you ever stopped to think what they actually mean? Maybe you have a vague idea what the difference is, but can’t put it into words. Or maybe you’re completely lost and are just pretending you know what everyone is talking about. Honestly, that’s what I did for about the first 12 years of my life, and I would have loved for someone to explain these labels. So let’s do that.

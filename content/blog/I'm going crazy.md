@@ -1,6 +1,7 @@
 ---
 date: 2024-02-28
 ---
+
 I'm going crazy. I'm sure you can see by some of my previous blog entries. I'm really struggling to understand what is really real, what my purpose is if there is one, what I should do with my life, et cetera, et cetera. I could go on and on about my difficulties, but I think that would only send me down the rabbit hole.
 
 Did you know that “down the rabbit hole” is actually from Alice in Wonderland, where Alice literally falls down a rabbit hole? While verifying this, I found on the Wikipedia page that there was a book made in 2021 called “Down the Rabbit Hole: Curious Adventures and Cautionary Tales of a Former Playboy Bunny” which is really funny to me.

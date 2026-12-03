@@ -4,6 +4,7 @@ date: 2024-11-25
 type:
   - essay
 ---
+
 We are in the midst of an intellectual crisis. In just a few years, book banning in the U.S. has become routine. Classroom discussions of race, gender, and sexuality are forbidden in an increasing number of Republican-controlled states. New laws are allowing parents to sue their school districts for possessing books on “critical race theory” and “gender ideology”, which is often just right-wing code for discussions of race, and gender and sexuality, respectively.
 
 These bans not only have dangerous ramifications for queer people, women, and people of color, but also for freedom of knowledge and freedom of speech. I'm not that interested in discussing the effects of these bans, since other people have discussed them far better than I ever could.
@@ -140,7 +141,7 @@ Special thanks to A. R. Sherbatov and Gregory J. Morgan for giving me feedback o
 
 [^7]: Gershoff, Elizabeth T. “School corporal punishment in global perspective: prevalence, outcomes, and efforts at intervention.” _Psychology, Health & Medicine_, vol. 22, no. Supplement 1, 2017, pp. 224-239. _Taylor & Francis Online_, https://doi.org/10.1080/13548506.2016.1271955. Accessed 20 July 2023.
 
-[^8]: U.S. Department of Education, Office of the Under Secretary. _Educator Sexual Misconduct: A Synthesis of Existing Literature_. June 2023, Washington, D.C., United States. _U.S. Department of Education_, https://www2.ed.gov/rschstat/research/pubs/misconductreview/report.pdf. Accessed 20 July 2023.  Harris Interactive. _Hostile Hallways: Bullying, Teasing, and Sexual Harassment in School_. American Association of University Women Educational Foundation, 2001. _Colorado Coalition Against Sexual Assault_, https://www.ccasa.org/wp-content/uploads/2014/01/AAUW-Hostile-hallways-report.pdf. Accessed 20 July 2023.
+[^8]: U.S. Department of Education, Office of the Under Secretary. _Educator Sexual Misconduct: A Synthesis of Existing Literature_. June 2023, Washington, D.C., United States. _U.S. Department of Education_, https://www2.ed.gov/rschstat/research/pubs/misconductreview/report.pdf. Accessed 20 July 2023. Harris Interactive. _Hostile Hallways: Bullying, Teasing, and Sexual Harassment in School_. American Association of University Women Educational Foundation, 2001. _Colorado Coalition Against Sexual Assault_, https://www.ccasa.org/wp-content/uploads/2014/01/AAUW-Hostile-hallways-report.pdf. Accessed 20 July 2023.
 
 [^9]: Fromuth, Mary Ellen, et al. “Descriptive Features of Student Psychological Maltreatment by Teachers.” _Journal of Child & Adolescent Trauma_, vol. 8, no. 2, 2015, pp. 127–135. _Springer Link_, https://doi.org/10.1007/s40653-015-0042-3. Accessed 20 July 2023.
 

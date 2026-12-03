@@ -1,6 +1,7 @@
 ---
 date: 2023-09-23
 ---
+
 My women's studies class is total shit. I was actually really excited about it, which is why I decided to take it despite it fulfilling no requirements for my major or graduation. Perhaps it will get better, but I worry it will not. There are a couple of main reasons why it's shit. Evaluating this has actually taught me more at a meta-level than the class ever could. You'll see as I talk about it.
 
 A major thing is that we're not actually engaging with feminist works. We have two professors who assign two readings per class, and one prof talks about each in class. We started with the introduction to Simone de Beauvoir's “The Second Sex”, which is a foundational feminist text, and two speeches by Audre Lorde, critiquing dominant white feminism from a black lesbian perspective. I agree with Audre Lorde overall; her thesis is that feminism is only enriched by including the experiences of various types of women, which I agree with.
@@ -20,7 +21,7 @@ Her use of Spanish was celebrated in our class. People are allowed to have diffe
 Another issue I have with the book is when she discusses her “psychic experiences”. She brings up the time when a red snake crossed her path, and she realized that the wind, the trees, the snake, were talking to her. I want to say that she's just being metaphorical, but she claims a reality to them. She writes,
 
 > Like many Indians and Mexicans, I did not deem my psychic experiences real. I denied their occurrences and let my inner senses atrophy. I allowed white rationality to tell me that the existence of the “other world” was mere pagan superstition. I accepted their reality, the “official” reality of the rational, reasoning mode which is connected with external reality, the upper world, and is considered the most developed consciousness — the consciousness of duality.
-> 
+>
 > The other mode of consciousness facilitates images from the soul and the unconscious through dreams and the imagination. Its work is labeled “fiction” make-believe, wish-fulfillment. White anthropologists claim that Indians have “primitive” and therefore deficient minds, that we cannot think in the higher mode of consciousness — rationality. They are fascinated by what they call the “magical” mind, the “savage” mind, the participation mystique of the mind that says the world of the imagination—the world of the soul — and of the spirit is just as real as physical reality. In trying to become “objective,” Western culture made “objects” of things and people when it distanced itself from them, thereby losing “touch” with them. This dichotomy is the root of all violence.
 
 This is fucking stupid. Rationality is not “white”; formal systems of logic were developed independently all over the world. To require proof is a necessary precondition to believe something. Saying “it's real because I say so” is not a good reason.

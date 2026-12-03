@@ -1,11 +1,12 @@
 ---
 date: 2025-01-21
 ---
+
 I don't remember the first time I saw my reflection. But I do remember one of the times after, when I was about 3 years old. I was alone in my room and I stared in the mirror. I wondered what purpose I'm here for. For some reason, I assumed that I must be here because I'm the consequential human. I was going to be the next Albert Einstein or something. I probably didn't know who Albert Einstein was but I thought I was gonna be something like that.
 
 As I aged, I came to the realization that I would not be the smartest person in the world, nor the most important to the world. So who am I?
 
-------------------------------------------------------------------------
+---
 
 It's often said that you can't see yourself. Photos are two-dimensional reproductions, your image in the mirror is flipped. But even if you were to have a perfect one-to-one recreation that you can view, that wouldn't be you, just a recreation. But are we not our arms, our torsos, our legs and our toes? Are they not us just as our face is?
 
@@ -17,7 +18,7 @@ I'd also say that if we can collectively think of two different concepts and und
 
 So can we see ourselves? We can see most of our physicality, just not like our face. Unless we were seriously deformed. But can we see our minds? To that, I answer: do we not already?
 
-------------------------------------------------------------------------
+---
 
 When I saw myself in the mirror, I was presented with the image of things I would consider objects, not subjects. This is the consequence of Lacan's idea of the mirror stage.
 
@@ -35,19 +36,13 @@ All of our thoughts and feelings are just consequences of our base desires and o
 
 Are pain and pleasure just corrections of this understanding of how to maximally achieve our base desires?
 
-------------------------------------------------------------------------
-
-
+---
 
 I stole the voices\
 Of characters on TV\
 Can I ever speak?
 
-
-
-
-
-------------------------------------------------------------------------
+---
 
 #### BLOG
 

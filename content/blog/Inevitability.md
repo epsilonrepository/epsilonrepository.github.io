@@ -1,6 +1,7 @@
 ---
 date: 2024-11-22
 ---
+
 Under Einstein's theory of relativity, space and time are parts of the same universal fabric. Every object travels at the speed of light; while some travel only through space, others travel also through time. Like how stationary objects don't experience changes in space, objects at the speed of light don't experience changes in time.
 
 Gravity is simply the curvature of spacetime. Although objects may appear like they are curving as they move past a particularly massive object, they can really be thought of as traveling in a straight line through a curved spacetime. Beyond the event horizon of a black hole, gravity is so strong that space and time can be thought of as switching places. At this point, traveling to the center of a black hole is as inevitable as traveling through time.
@@ -13,7 +14,7 @@ So many adults have tried telling me that everything will be ok. And yes, we're 
 
 There are ways to fix this. There are steps we can take to stop this. But they won't happen because we have the Democratic Party as the only real opposition. And they are stupid. The lesson they seem to be taking is that we shouldn't mention trans rights or pronouns, even though Kamala Harris didn't mention those things and she still lost. And the people on the Left who are in power don't have the spines to do anything about this.
 
-In the outro of “That Funny Feeling”, Bo Burnham repeats “Hey, what can you say? We were overdue / But it'll be over soon, you wait”. There is no inevitable march of progress. I don't think we were “overdue” *per se*, but we certainly overestimated the strength of this march. We are heading backwards in a really scary way. There are conservative swings, and there is now. We have a real potential for an authoritarian government.
+In the outro of “That Funny Feeling”, Bo Burnham repeats “Hey, what can you say? We were overdue / But it'll be over soon, you wait”. There is no inevitable march of progress. I don't think we were “overdue” _per se_, but we certainly overestimated the strength of this march. We are heading backwards in a really scary way. There are conservative swings, and there is now. We have a real potential for an authoritarian government.
 
 People forget that Hitler was put in power through a democratic process. After seeing Palestinian civilians being indiscriminately bombed and put into concentration camps over the past year, I have very little confidence in popular opposition to atrocities. People are uneducated, or they don't care about other people, or they're simply just stupid, or a combination of all of that, or something else. I don't exactly know why, but it's at least clear to me (and to [Michael Moore](https://substack.com/home/post/p-151567206)) that we are not good people.
 
@@ -31,4 +32,4 @@ I imagine that 2028 will be another 1992 moment, where Democrats are forced to r
 
 The question is, will Democrats respond to the moment? No. Of course they won't. But maybe a third party will.
 
-My area has been in a drought recently. We aren't supposed to set fires because the dryness is fertile ground for wildfires. Despite how impossible it might seem, perhaps this moment is making seemingly impossible political shifts possible. Who knows, maybe Bernie Sanders & co will start a political party. “[Stay tuned](https://x.com/BernieSanders/status/1854271157135941698)" can't mean *nothing*.
+My area has been in a drought recently. We aren't supposed to set fires because the dryness is fertile ground for wildfires. Despite how impossible it might seem, perhaps this moment is making seemingly impossible political shifts possible. Who knows, maybe Bernie Sanders & co will start a political party. “[Stay tuned](https://x.com/BernieSanders/status/1854271157135941698)" can't mean _nothing_.

@@ -1,6 +1,7 @@
 ---
 date: 2025-02-19
 ---
+
 A dozen or so 5-year-olds walked in a line, approaching the classroom at the back corner of the massive school complex. It was the second day of kindergarten, after all the first-day jitters had gone away. I was being brought by the folks from my supplemental “kindergarten plus” program that ran in the first half of the day (my town still hadn't mandated full-day kindergarten).
 
 I stared at my feet as I walked; I didn't want to fall on this novel terrain. I was new to the bunch—I had just moved from Alabama a few months prior. New Jersey was, well, new. All of my associations were made away from here. I wasn't scared—or at least, not any more scared than I usually was with everything. I was just uncertain. I knew that I didn't know much.

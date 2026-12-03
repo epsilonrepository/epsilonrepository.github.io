@@ -1,6 +1,7 @@
 ---
 date: 2023-04-20
 ---
+
 I had one of the most significant days of my life on Monday. I declared my major as political science, which I knew from the beginning I would do but still it's a big deal. I got a major advisor (my college spells it “adviser” — fucking nasty. Although I think grammar is descriptive rather than prescriptive, I'm going to make an exception and say that is just incorrect), who is pretty cool. And I got the biggest double in my dorm during room draw. April 17, 2023, is one for the history books.
 
 Naturally, the world doesn't want me to get too happy, so I immediately got sick on Tuesday. It's just a cold, but it still sucks. I think the worst thing about getting sick is that your sleep quality plummets. Your body is sore and your mind is sludge.
@@ -23,9 +24,7 @@ This is really significant. To maintain this order, schools sacrifice students' 
 
 btw I had this realization as I was pissing
 
-
-
-------------------------------------------------------------------------
+---
 
 #### BLOG
 

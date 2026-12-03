@@ -5,6 +5,7 @@ type:
 coauthors:
   - J. Lincoln Dauer
 ---
+
 “Students should be more open to religion at Vassar” is a reasonable and agreeable statement. [The opinion article of that name](https://miscellanynews.org/2023/09/27/opinions/students-should-be-more-open-to-religion-at-vassar/) by Catherine Borthwick '24 and Eli Cuomo '24, published by _The Miscellany News_ on Sept. 27, is not as reasonable as its title suggests. The negative experiences of religious people at Vassar are valuable perspectives to share, but the article's diversion into Christian apologia and general scorn for the nonreligious is concerning.
 
 We want to make it absolutely clear: we are not attacking religious individuals. Everyone has the right to engage in personal religious practice, and we respect that right. This response is not intended as an attack on religion, but rather, an explanation of why religion should not have a privileged role on Vassar's secular campus.

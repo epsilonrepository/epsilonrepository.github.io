@@ -1,11 +1,12 @@
 ---
 date: 2024-10-20
 ---
+
 I feel like I'm going crazy. I hear again and again that I need to find my own way in the world, that to live a good life is to live a life that is your own. But am I really my own person? I feel more and more that I am just a collage of aspects that I stole from other people.
 
 I've been looking into psychology a bit, and it's very interesting. I'm very interested in Freud's ideas of the id, ego, and superego. Freud was a crackhead but he also had some good ideas believe it or not. Although I do have issues with people just taking him at his word even though some of his ideas seem to be unscientific. But whatever.
 
-I love stages. I was really into astrology in part because it puts chapters into your life. The planets move from house to house, sign to sign, and in each stage it signifies different expressions of some area of life. Zodiacal releasing simplifies this concept — periods of your life are ruled by a certain sign, and sub-ruled by other signs. 
+I love stages. I was really into astrology in part because it puts chapters into your life. The planets move from house to house, sign to sign, and in each stage it signifies different expressions of some area of life. Zodiacal releasing simplifies this concept — periods of your life are ruled by a certain sign, and sub-ruled by other signs.
 
 I bring this up because I have been looking into Erikson's stages of psychosocial development. I'm unsure how scientific it is, but I haven't seen people really knocking it except for being centered on Western white men, which isn't much of a problem for analyzing me. The stage I am currently in, I believe, is the conflict of identity versus role confusion. In this stage, we ask “who am I?” And I must answer that I feel like no one.
 

@@ -1,6 +1,7 @@
 ---
 date: 2023-09-08
 ---
+
 I'm back in school and back in society. This means we're gonna have some interesting insights on the blog!!! I wonder if this will mean I will post more or less or just the same. I'm curious to find out.
 
 But first, our favorite new part of the blog: patch notes! I added a new section: Miscellaneous. You'll never guess what's in it. I intend to finally fulfill the purpose of this repository: put my shit somewhere. This means that there's some bad stuff in there. Unpolished, unfinished, whatever. I also changed the contact section to be an “about” section, which is a bit more useful. Did that require me changing literally every single page on the website because there's no way to transclude a header using HTML? Well obviously it did or else I wouldn't be asking the question. I also changed the highlight color. That's about it.

@@ -1,6 +1,7 @@
 ---
 date: 2023-06-11
 ---
+
 I've felt a weird sense of panic ever since I've stopped wanting to die. Like I want to make sure that my life is as documented as possible. The Epsilon Project is a big part of that. The blog is to conquer my perfectionism and just write. The repository is to make sure my old work doesn't go to rot.
 
 I can't help but think about what would happen if I unexpectedly died. Because I have no idea when I will die, none of us do. I could have a long life and die at 89; I could get hit by a car when I'm 47; I could be kidnapped in two days; there could be a cure to mortality and I live for a hundred thousand years. I've tried to leave letters behind in case of my untimely demise but I keep procrastinating on it.

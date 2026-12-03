@@ -1,6 +1,7 @@
 ---
 date: 2025-01-17
 ---
+
 It's been a few months since I did a blog post. Honestly I've been feeling super paralyzed. I have been feeling almost afraid to write in this blog because I am worried that it won't quite fit or I'll need to move it somewhere else. I think that's my OCPD talking. Did I ever update the three people who read this blog about that diagnosis? I don't think I did. I keep collecting mental illnesses like Pokémon.
 
 Anyway, I decided I would engage with this blog again so that way it is real again in my mind. And since it's 2025, why don't I start off the year with my favorite kind of blog post: the meta, self-referential kind. This time though, I'm coming up with this shit on the spot. I might have done that before idk

@@ -1,9 +1,10 @@
 ---
 date: 2023-09-07
 ---
+
 In my education class we were reading an excerpt from David Cohen's book “Teaching and Its Predicaments”. I disagree with some stuff he says and agree with other stuff. I found a quote that I found to be really intellectually stimulating.
 
-“A carpenter can produce results if he has the skills and knowledge of the trade, the will to work, and good materials, but all of a teacher's art and craft will be useless unless students embrace the purposes of instruction as their own and seek them with their own art and craft. This is one reason that students' resistance to teachers' direction can be a potent source of students' influence; *it can be threatening not simply because students defy authority but also because they deny teachers success.*” (emphasis added)
+“A carpenter can produce results if he has the skills and knowledge of the trade, the will to work, and good materials, but all of a teacher's art and craft will be useless unless students embrace the purposes of instruction as their own and seek them with their own art and craft. This is one reason that students' resistance to teachers' direction can be a potent source of students' influence; _it can be threatening not simply because students defy authority but also because they deny teachers success._” (emphasis added)
 
 And that got me thinking about building organized student power.
 

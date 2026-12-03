@@ -1,6 +1,7 @@
 ---
 date: 2023-07-21
 ---
+
 About three to four weeks ago, I got this weird irritation on my gums on the top left side above my molars. Granted, I may have forgotten to brush my teeth for like two days, but this is what happens when you have brain funnies. So this has happened before, like a bunch during my depressive periods when I don't take care of myself, but usually a week of painful brushing will bring it back to normal. But this time… it didn't!!!!
 
 So for the first time in recent memory, I went to the dentist not for a routine cleaning. And because I'm now going to the adult dentist instead of the pediatric dentist (as evidenced by the fact that I refer to it as a “pediatric dentist” and not a “kid dentist”), I don't even get a toy from the treasure chest. \>:( I think adult dentists should have treasure chests too, but with adult toys. Ok wait that sounds bad thats not what I meant

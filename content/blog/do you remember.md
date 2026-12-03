@@ -2,6 +2,7 @@
 title: do you remember?
 date: 2025-02-03
 ---
+
 People's first memories tend to be around age 2 or 3. Not mine! I have a few memories of being an infant. I mean I assume I was an infant because I couldn't walk or move in any measured way, and I was in a crib. I know scientists say that memory is extremely fallible and unreliable, but I remember remembering these memories since young childhood. Also, I don't claim to know any super specific details. And these memories only make sense from a first-person perspective, unlike some other memories implanted through retellings by family members and friends, where I see them more in third-person.
 
 What are the memories you ask? Well it's hard to articulate them, they were more feelings than events. When I was a baby, I remember coming in and out of consciousness. I couldn't exactly say that it was like an on-off switch; it could have been more graduated. But I do remember that it was possibly somewhat under my control. The times I remember were when I put an extreme amount of effort to try to be aware. I don't know why, I just knew that it was important for some reason, in a selfish way.

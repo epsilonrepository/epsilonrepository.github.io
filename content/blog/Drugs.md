@@ -1,6 +1,7 @@
 ---
 date: 2024-04-19
 ---
+
 I would never do drugs! I'm not 21 yet, so doing drugs would be illegal, and I don't do illegal things. Don't get me misconstrued. When I say that I did a drug, it's just shorthand for doing a drug in Minecraft.
 
 With that disclaimer out of the way, drugs are amazing. There's a reason why people do them. They are an experience like no other. All you do is drink some tangy drink and everything is so much funnier and blurrier and you remember how much you love your friends and you forget why you hold back. I think not considering alcohol a drug is stupid and simply reflects our social constructions around the acceptability of drugs.

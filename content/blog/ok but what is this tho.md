@@ -1,6 +1,7 @@
 ---
 date: 2023-05-11
 ---
+
 So this isn't Bapple Blog. Ok so I may have changed my mind… but I think it's for the better! So I'm starting the Epsilon Repository, which is basically a catch-all for everything I write. So this will include my blog, essays, poetry, and other stuff that you can't even think of because your brain is so small.
 
 But why “Epsilon”? It stems from my music, actually. When I uploaded music under “Bapple Business”, I named my projects using Greek letters. My first EP was Alpha, then my two albums were Beta and Gamma. I later released some songs and grouped them together under the title “In the Interim”, which is supposed to reflect the fact that I was working on Delta while making them. Delta later became Evening Rumination, which I released under the name “Plain Henley”. As you can see, I have many a identity crisis.

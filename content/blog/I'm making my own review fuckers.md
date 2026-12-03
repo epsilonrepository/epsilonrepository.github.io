@@ -1,6 +1,7 @@
 ---
 date: 2023-06-18
 ---
+
 I've been revisiting my electronic music lately.
 
 For one, I'm releasing some remixes of my songs that have been trapped on my iPad. Since I'm abandoning the “Bapple Business” moniker (for music at least), why not celebrate my music by putting out the crazy fun stuff too? Enough time has passed (almost three years) to separate it from my serious releases.

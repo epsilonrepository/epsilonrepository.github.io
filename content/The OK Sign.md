@@ -6,6 +6,7 @@ type:
 part of:
   - "[[Down to Business]]"
 ---
+
 ## Introduction
 
 Hate is a poison that seems to find its way into every part of our culture. With the rise of social media in the new millennium and the election of Donald Trump in 2016, hate groups have been able to achieve a concerning level of mainstream success.

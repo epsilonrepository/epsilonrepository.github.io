@@ -1,9 +1,10 @@
 ---
 date: 2024-01-21
 ---
-Desire is taken as a positive thing, which I agree with. But there's something uncomfortable and unnerving and evil about it as well that we tend to forget. Someone is an *object* of one's desire, and that is almost always in some way dehumanizing. You dissect them in your mind. There's a reason why “eye candy” is a little rapey, but this is done all the time — when “eye candy” is discussed, this dynamic is brought to light. This isn't to say that everyone has a desire for *rape*, but rather that we think about people in ways they often do not and cannot “consent” to.
 
-I would say that freedom of thought is fundamental, that we should be able to think about other people in whatever way we want, that action is the only arbiter of morality. But when you discover you are an object of desire, it can feel violating, especially if that desire is not reciprocated. In some way, you learn that another person — perhaps someone you knew previously — has *done things* to you — only that the “you” in question is a symbolic you, not the real you.
+Desire is taken as a positive thing, which I agree with. But there's something uncomfortable and unnerving and evil about it as well that we tend to forget. Someone is an _object_ of one's desire, and that is almost always in some way dehumanizing. You dissect them in your mind. There's a reason why “eye candy” is a little rapey, but this is done all the time — when “eye candy” is discussed, this dynamic is brought to light. This isn't to say that everyone has a desire for _rape_, but rather that we think about people in ways they often do not and cannot “consent” to.
+
+I would say that freedom of thought is fundamental, that we should be able to think about other people in whatever way we want, that action is the only arbiter of morality. But when you discover you are an object of desire, it can feel violating, especially if that desire is not reciprocated. In some way, you learn that another person — perhaps someone you knew previously — has _done things_ to you — only that the “you” in question is a symbolic you, not the real you.
 
 Since almost all of us experience desiring other people, there's unspoken common knowledge of what those “things” might be. This should be a cause for mutual understanding and non-judgment. But it's hard to separate this from systemic power differentials that people have, specifically along gender lines. When you are the desirer, it grants you power in this mental, symbolic way. We must understand this when reckoning with the fact that men are expected to make the first move on women. It is a predator-prey dynamic. Queer relationships expose this — when a straight man is asked out by another man, there is a shock that they are the one being desired. They lose power, they feel violated. This is a basis of the gay panic defense.
 
@@ -15,7 +16,7 @@ I think what is so comforting in relationships between men (and I assume between
 
 When I say “objectification,” I don't mean that desire necessarily requires that the object of desire to lose their humanity. But rather, what I was saying before, the act of desiring is an act that cannot be resisted by the object of desire. Consent is not needed for these thoughts. And these thoughts may not be actions that affect you — thought is a one-party game after all — but they do affect the symbolic you. When the action of desire is revealed, this dynamic is also revealed.
 
-I guess “desire” is not the right word to use, maybe “fantasize”? I think fantasy and desire go hand and hand, because understanding *what* you desire necessarily requires the mental enactment of that desire — fantasy.
+I guess “desire” is not the right word to use, maybe “fantasize”? I think fantasy and desire go hand and hand, because understanding _what_ you desire necessarily requires the mental enactment of that desire — fantasy.
 
 I've become less disgusted and ashamed by sex, romance, and desire recently. I hope we can arrive at a point where we all understand and forgive each other for what is a natural, pleasurable, fulfilling, and deeply human experience.
 

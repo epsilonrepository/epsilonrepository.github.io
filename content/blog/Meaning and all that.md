@@ -1,6 +1,7 @@
 ---
 date: 2023-07-28
 ---
+
 I wonder if this archival project is bad for me. My therapist keeps stressing “mindfulness” to me, which is all about being present in the moment, but I feel like this is kinda antithetical to that. But it reassures me that what I think is important (and what is not as important) is still preserved when I become a vegetable. I'm unsure whether to preserve stuff that I find embarrassing, because on one hand I could totally not include it but on the other hand who am I to say what I should be remembered by?
 
 A couple release notes: I added some school works! Some of it is completely obscure and difficult to understand without the proper context, but some of it is self-contained and explained within the works themselves. I have countless amounts of work from school, so they are listed in their own separate index. I also added some essays, some are transcripts from my YouTube channel, while others have been published in school newspapers. In general on this site, I'm trying not to separate by quality or importance, but by type and by source. Otherwise, I'll be horribly self-critical. Like I do that shit with playlists and stuff and it's so difficult to pick the “best” things. Also if you check at the bottom of a page, you'll see the type of document it is (blog, essay, etc) and either the previous and next entries (like in blogs or any sequential thing) or some suggested other pages (e.g. reflections on that document) or nothing.

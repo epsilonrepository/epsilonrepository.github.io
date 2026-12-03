@@ -6,6 +6,7 @@ type:
 part of:
   - "[[Down to Business]]"
 ---
+
 North Korea is notorious for its cultish conventions. From a very young age, children must memorize various songs that express their love for their country. Students must swear allegiance to the state every single day, and if they refuse, they could be put into custody or even beaten and assaulted. And this indoctrination works: endorsing the state is practically synonymous with being a good person. You might think all this sounds a little bit familiar, and that’s because it is. This is the United States of America.
 
 Now I am in no way trying to trivialize the horrors that go on inside the borders of North Korea. The penalties for expressing a negative opinion of the state in North Korea are far worse than anything we could imagine in the United States. My purpose in placing these American traditions in North Korea was to view ourselves from an outside perspective, because patriotism is so ingrained in the American psyche. I’m not saying that patriotism is a completely negative thing. Instead, I would like to take an in-depth look into what it is, if it is rational, and if it is beneficial.
@@ -55,6 +56,7 @@ So, should you be proud of your national identity? Well, your citizenship is som
 This isn’t to say Americans shouldn’t express their culture. There isn’t a good reason not to, but being proud of your culture doesn’t make sense. That’s also not to say that you should be ashamed to express American culture. There’s nothing to be ashamed of, at least in general.
 
 ## Sources
+
 - _Heritage Foundation:_ [What is Patriotism?](https://www.heritage.org/conservatism/commentary/what-patriotism)
 - _Wikipedia:_ [Patriotism](https://en.wikipedia.org/wiki/Patriotism)
 - _Wikipedia:_ [Anti-patriotism](https://en.wikipedia.org/wiki/Anti-patriotism)

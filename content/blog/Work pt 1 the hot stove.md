@@ -2,6 +2,7 @@
 title: "Work pt 1: the hot stove"
 date: 2025-04-14
 ---
+
 CW: mental illness
 
 Remember when I said on my YouTube channel that I would be making more videos? Lol

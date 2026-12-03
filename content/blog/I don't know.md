@@ -1,6 +1,7 @@
 ---
 date: 2024-06-05
 ---
+
 How do we sleep? Like not physiologically or whatever. What am I supposed to do to fall asleep? No one tells us; we are just supposed to know. Evidently, I do know, since I fall asleep every night. But I never remember falling asleep. I remember getting into my pajamas, turning my lights off, laying in my bed, and closing my eyes — but that's not sufficient, obviously. I could do all those same things and just not fall asleep. That happens a lot actually, and it keeps me up. So there must be some other thing that I do or that happens that I don't remember but is necessary for me to fall asleep. And every night I have to figure it out.
 
 Obviously I do it, but I don't know I'm doing it. Which means that I must already be in some stage of sleep. But how did I get there? Maybe I figure it out and then forget by the morning. Maybe I'm overthinking it. But you know how when people take your photo and you have to ask what you should do with your hands? What do you do with your brain when you're trying to sleep?

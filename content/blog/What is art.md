@@ -1,6 +1,7 @@
 ---
 date: 2025-02-27
 ---
+
 I've been thinking a lot lately about what art is. Or rather, what is it for? It seems so entangled with the human condition and yet to verbalize a purpose for it seems strange. Is that banana duct taped on the wall art? It's one thing to claim it's bad art; it's another to claim it's not art at all. But of course, there are things in the world that are art and there are things that are not. There must be a dividing line somewhere, surely.
 
 I'm not really interested in telling people what they do isn't art. Rather, what is art doing? Why do we feel compelled to do things that we call art?
@@ -29,9 +30,7 @@ Is it a coincidence that we witness art at the dawn of civilization? What if art
 
 We can never know what these cave paintings were actually for. We can only take educated guesses now. But someone had to be the first, and they had to have had a reason.
 
-
-
-------------------------------------------------------------------------
+---
 
 #### BLOG
 

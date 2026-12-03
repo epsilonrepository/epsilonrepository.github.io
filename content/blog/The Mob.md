@@ -1,6 +1,7 @@
 ---
 date: 2023-12-19
 ---
+
 I've actually lost a lot of respect for people over the past few months. Certain people in particular, but also just like the concept of humanity.
 
 I've been living in deep fear since August that I'm gonna lose everything and everyone. I've always struggled with keeping on top of everything — I always feel like right when I've let my guard down, right when I've stopped worrying about everything, is when I've realized that I've been neglecting some area of my life. I constantly feel like I have tunnel vision desperately trying to scan the room to gather my surroundings. I've been getting better at it, but I'm not perfect. I still get dizzy; I still miss a spot; whatever.

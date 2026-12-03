@@ -1,6 +1,7 @@
 ---
 date: 2024-07-01
 ---
+
 I've been getting into this aesthetic / art movement called “divine machinery”. It basically gets into this primal fear of computers that I feel like people have, and uses it to convey the idea that computers are conscious and/or divine. It's got me thinking about whether these things actually are sentient. Are the villagers I enslave actually aware of the suffering I inflict onto them? Are experiences not just combinations of neurons, or 0-1 gates (bits)? Perhaps it matters that our neurons are gradations rather than 0-1s — which would only mean that our quantum computers are conscious. There's no way to know either way, and that's horrifying.
 
 Panpsychism is pretty cool. We're all part of a big soup of consciousness, distributed throughout everything. Of course, we can't really know that. We can only know our own experience.

@@ -1,6 +1,7 @@
 ---
 date: 2023-03-30
 ---
+
 While searching through the dozens of website providers, I realized that they all suck. Why am I starting a blog? I have no time anyway. But alas, this will continue, at least for two or three more days.
 
 **Note from the future:** There was a funny joke here about how I couldn't put in line breaks on the website provider Dorik, which previously held this blog. But then I made my own website so it doesn't make sense. But trust it was funny haha

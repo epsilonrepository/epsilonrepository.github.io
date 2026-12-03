@@ -1,6 +1,7 @@
 ---
 date: 2024-02-29
 ---
+
 I really want to say that everything I do is intentional. That you can look infinitely into my creations and understand my decisions at every level. But alas, that is not true.
 
 What the fuck is the word “alas”. Google/Oxford defines it as “an expression of grief, pity, or concern” so when I die, I want every speaker to end their speech with “alas”.
@@ -10,11 +11,10 @@ That's not to say that I don't put a lot of thought into my creations that will 
 For example, these few paragraphs from “Honesty” were a stroke of genius to me
 
 > First, I only sorta stand by the stuff I say. A lot of what I post on this blog is written in a late-night haze. These ideas are, more often than not, very undeveloped. I'm not rereading this shit more than like once. There is no other person catching what might be misconstrued. I try to write things clearly but sometimes that doesn't happen. I think this is a sacrifice I need to make if I want to combat my perfectionism. So it's not that I don't stand by what I write, I do, but what I write might not be what I mean, if you know what I mean.
-> 
+>
 > Also I realized that I haven't been putting in my commas where they should be. I think I started doing this to portray that this writing is not polished, but I think I'll try to incorporate them now. I love commas so much, I don't want to leave them behind.
-> 
+>
 > Also, I love putting in various fun writing quirks that I sometimes have to take out of my writing when I revise. Like “what I write might not be what I mean, if you know what I mean” is genius to me. I like to make use of repetition in fun ways, or various stylistic changes to mean certain things. So keep on the lookout, I guess?
-
 
 I love reiterating certain themes over and over again, or using choices of syntax to reference a point I'm making. Or I'll make something intentionally be a double entendre or be ambiguous. I don't revise these things so it's not super polished, and honestly some of these things might be really obvious and I just think that they're super hidden and it comes across as a “im 14 and this is deep” but FUCK OFF i don't find anything else enjoyable anymore so let me live in this one delusion for once.
 

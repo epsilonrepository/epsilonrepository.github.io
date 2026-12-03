@@ -1,6 +1,7 @@
 ---
 date: 2023-10-25
 ---
+
 I've hit quite a stride in my next music project. I have a few songs that are fleshed out, with chords and instrumentation largely completed. The lyrics on the other hand… And the melodies are demos at best
 
 The EP, codenamed Epsilon, will be a lot more electronic. I've liked returning back to my electronic roots, albeit with a much more sophisticated understanding of production. A big problem with acoustic guitar is that it's VERY difficult to make sound good when you have shitty equipment. I don't even need equipment to record synths because it's all MIDI. So hopefully it sounds a bit more professional, even though I'm an amateur faking it.

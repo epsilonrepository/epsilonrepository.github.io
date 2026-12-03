@@ -4,6 +4,7 @@ type:
   - video essay
   - essay
 ---
+
 ## Introduction
 
 If there's one thing every student can agree on, it's that homework sucks. It's a huge pain, but that soon might be changing. There's a huge debate right now on whether to limit the amount of homework, and I would like to put in my two cents. Listen, because this might change your opinion of homework forever.
@@ -83,6 +84,7 @@ Well, what can we do right now? You could start by contacting your Board of Educ
 The pain you feel doing homework could be solved, because the facts back you up. Right now, homework does more bad than good. We can’t ignore the facts because following the past is comfortable. We have to do what’s best for students, because in a few decades, they won’t be students anymore. We depend on education for the future, so it’s important we get it right. And right now, the biggest issue is homework.
 
 ## Sources
+
 - _CNN:_ [Is homework making your child sick?](http://www.cnn.com/2014/03/21/health/homework-stress/)
 - _Galloway et al:_ [Nonacademic Effects of Homework in Privileged, High-Performing High Schools](http://www.tandfonline.com/doi/full/10.1080/00220973.2012.745469)
 - _Wonderopolis:_ [Why Do We Have Homework?](https://wonderopolis.org/wonder/why-do-we-have-homework)

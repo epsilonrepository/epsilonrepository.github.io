@@ -1,6 +1,7 @@
 ---
 date: 2024-04-03
 ---
+
 I recently put a piece called [The Angel and the Devil](../../misc/angel-devil.html) onto the Miscellaneous section. It was honestly a flow of consciousness, but split in three: me, the eponymous Angel, and the eponymous Devil. Why did I do this? Well, in the midst of my slow-motion fall into psychosis, I thought it would be valuable to record what I'm thinking about. It actually helped me think through certain things.
 
 You don't have to read it. It's more for me. Actually everything on this website is mostly for me.

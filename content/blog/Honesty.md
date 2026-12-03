@@ -1,6 +1,7 @@
 ---
 date: 2023-06-18
 ---
+
 I’ve been thinking recently about how honest I want to be on the blog. I’ve been treating it like a pseudo-diary and maybe that’s not healthy.
 
 Isn’t it funny how honesty is supposed to be a good quality but then when you’re actually honest it’s bad? I don’t disagree with the social norms here but I’m just saying it’s pretty funny. I do still think honesty is important for healthy relationships, and staying honest is how you avoid big fuck ups down the line. Obviously white lies are sometimes ok, but sometimes people try to treat not telling people the big things as something that is necessary for good relationships. NO! That’s how you end up with someone incompatible, whether as a friend or a partner or whatever. But I don’t know, whatever.

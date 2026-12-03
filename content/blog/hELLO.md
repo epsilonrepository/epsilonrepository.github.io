@@ -1,6 +1,7 @@
 ---
 date: 2023-03-28
 ---
+
 Welcome to Bapple Blog, the worst blog ever. This is mainly just gonna be my dumping ground for any miscellaneous things that I want to write or have written. It will be shit. I do not expect anyone to read it. It will exist despite this.
 
 Let me introduce myself: My name is Edward. I'm scared of sharing my name but I'm doing it anyway. I'm a college student at the moment. I like writing about politics, music theory, student rights, and some other random crap too. I like the Oxford comma. I like to think of myself as a good person but that's up to interpretation.

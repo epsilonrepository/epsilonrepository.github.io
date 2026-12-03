@@ -1,6 +1,7 @@
 ---
 date: 2024-07-28
 ---
+
 It's been a weird two days since I uploaded my Senate video. I don't know how, but I guess my video was provocative enough to enter into conservatives' feeds. It obviously hit a nerve — I got 1,000 views, 24 likes, and 43 dislikes in two days.
 
 It's weird because I didn't expect the video to exit my bubble. I mean I wanted it to. I'm trying to take YouTube more seriously, as something to do because I'm bored, but also as a way to build my credentials and accomplishments.

@@ -2,6 +2,7 @@
 date: 2026-03-15
 title: What took so long?
 ---
+
 So, it's been a while, huh. What took so long? (ha that's the title of the thing get it). Well you won't be surprised to hear that I am depressed. I'm less depressed than I've been in the past, so don't worry. It's just a general malaise that I have to work through.
 
 But also I think it's just a general indecisiveness that I've been dealing with that has prevented me from doing things. It's kind of addicting to see yourself drift further and further away from other people. I'm not sure why though. Sartre has this idea called "the look" where the presence of another person causes one to look at themself as an object (rather than purely a subject) through what they imagine their gaze to be, which can be distressing. I thought this was just a cope for social anxiety (which I have believe it or not) but I actually think he was on to something.
@@ -38,7 +39,7 @@ If we consider the self, the universe at large, to have this tendency, we must k
 
 Oh also I've made some improvements to the website! I updated the home page to be more flashy. Because why not make this website cool? It's also just renamed it "Edward's Repository" because I'm out of my Epsilon era! Well, I still need to make the songs that reflect that era in order to close it. But I see the end. Also yes, I know all of what I just said was extremely cringy. But cringe is dead. I don't need to cringe at myself on this blog, that's not the point of the fucking thing. And I think it's healthy to think about the stages of your life. I call them greek letters because it stems from when I was working on musical projects in middle school and I needed a way to name them. I used Greek letters because it was easier to remember for me than saying regular letters or numbers.
 
-I'd like to write more on here. I've just replaced this outlet with other stuff. Like an even *more* personal journal (because that's probably healthy). But I do like the website. It's fun. I did try to write stuff for the blog before, but I thought they were maybe too personal to post. Or maybe I'm just scared to let myself be known.
+I'd like to write more on here. I've just replaced this outlet with other stuff. Like an even _more_ personal journal (because that's probably healthy). But I do like the website. It's fun. I did try to write stuff for the blog before, but I thought they were maybe too personal to post. Or maybe I'm just scared to let myself be known.
 
 Is it good to be naked? I don't know. It's a trust fall. I've always wanted to do one of those, but I never had. But I'm running out of time. Time is limited. You don't realize that as a kid. You know nothing more. There is a difference between a simulation of the thing and the actual thing. The simulations are slowly being replaced with the real thing. And now, I am realizing that I am crystallizing before my very eyes. I am being created. And I would hate for my creation to fail. And it is possible. And it is possible that my trust fall will go without help, and I slam my skull into the cold ground. But maybe not.
 

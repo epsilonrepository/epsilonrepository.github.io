@@ -5,6 +5,7 @@ date: 2024-12-30
 type:
   - essay
 ---
+
 This past Thanksgiving, my dad asked me if my peers were using ChatGPT to write their papers. I told him that I don't know for certain what other students do, but I certainly don't use it. Even if I wanted to cheat, ChatGPT as it exists today is simply too rudimentary to write college-level analysis.
 
 That isn't to say that AI hasn't transformed my learning over the past few years. For example, I'll sometimes use AI to summarize readings. To be clear, I never skip actually reading the text. Instead, the summary allows me to get a grasp on the main ideas so the task of reading is less daunting. I would never use it to skip the readings; understanding academic writing is an essential part of my college education.

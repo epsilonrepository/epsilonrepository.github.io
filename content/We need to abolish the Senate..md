@@ -4,6 +4,7 @@ commentary: "[[Senate commentary]]"
 type:
   - essay
 ---
+
 ## Introduction
 
 The United States Senate is an inherently undemocratic body that needs to be abolished. It is really that simple. Before I explain why this is the case, we need to get something out of the way: some of you may be feeling anger towards the suggestion to abolish half of Congress. Why? First, patriotic sentiments have the ability to obstruct constitutional change. Because a patriot personally identifies with their country by definition, many patriots will tacitly assume that their country is fine the way it is, out of an instinct of self-preservation. This assumption makes convincing many American patriots difficult — especially true with long-lasting, constitutional institutions like the Senate. Second, your race, political party, political views, and other groups that you identify with can impact your opinion on this issue, as debates about the Senate often center on how much power various groups should have.

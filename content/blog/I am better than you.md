@@ -1,6 +1,7 @@
 ---
 date: 2023-08-05
 ---
+
 I updated the site again. The biggest thing was that I consolidated the CSS into one file, which is a lot easier to maintain and keep track of. While I was doing that, I made some spacing a bit nicer. I also updated the magenta color to be more vibrant, which you maybe noticed? I also shortened some code to remove redundancies. And while I was doing that, I added some arrows for the links at the bottom. Yay more patch notes!!!
 
 I might make the highlighting a different color, but I didn't want to make it magenta because that would be too much magenta, but another color would ruin the fun monochromatism. So we'll see what happens I guess.

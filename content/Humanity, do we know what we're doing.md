@@ -5,6 +5,7 @@ type:
   - essay
 date: 2025-02-17
 ---
+
 On a Saturday night before finals week, I did what any college student would do to relieve some stress: watch _2001: A Space Odyssey_, alone in my dorm.
 
 _2001: A Space Odyssey_ is a polarizing film, in large part thanks to its ambition. As the YouTuber [exurb1a](https://www.youtube.com/watch?si=jsrpwHrqunmwmfS-&v=9vzDTKwSBHM&feature=youtu.be) observed (along with many others), the film aspires to be a modern myth. When I say “myth”, I don't mean a belief that's not true. The myths I'm talking about are stories, often with supernatural elements, that attempt to answer certain foundational questions for a culture. Among other things, _2001: A Space Odyssey_ engages with the themes of human progress and evolution, offering a narrative spanning from prehistory to the future.
