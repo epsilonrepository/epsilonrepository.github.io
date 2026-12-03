@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: epsilonrepository.github.io/quartz
+  baseUrl: epsilonrepository.github.io
   ignorePatterns:
     - private
     - templates
