@@ -1,10 +1,9 @@
 ---
-subtitle: "In responding to a growing censorship movement, a fundamental question has been lost: Who should control what students learn?"
+subtitle: Who should control what students learn?
 date: 2024-11-25
 type:
   - essay
 ---
-
 We are in the midst of an intellectual crisis. In just a few years, book banning in the U.S. has become routine. Classroom discussions of race, gender, and sexuality are forbidden in an increasing number of Republican-controlled states. New laws are allowing parents to sue their school districts for possessing books on “critical race theory” and “gender ideology”, which is often just right-wing code for discussions of race, and gender and sexuality, respectively.
 
 These bans not only have dangerous ramifications for queer people, women, and people of color, but also for freedom of knowledge and freedom of speech. I'm not that interested in discussing the effects of these bans, since other people have discussed them far better than I ever could.

@@ -4,7 +4,7 @@ Since writing and publishing it, I have progressed past some of the viewpoints I
 
 Before I break my piece apart line by line, I should note I had a few goals for it. One was to shift our arguments against AI from concerning exploitation (which people don’t really care about) to value (which people inherently do care about). I also think the exploitation argument can sometimes be a weak one because of how much art is recycled. I was also operating with a latent opposition to “intellectual property” as a concept, which I wasn’t quite conscious of.
 
-I still think generative AI has _some_ value for us in how we can see the results of a particular mathematical process. It’s something similar to and inspired by human inspiration, but it's still distinctly nonhuman, so interrogating the nuances is critical to our value judgement of what it produces. This argument kinda misses the larger point in 2026, but I felt it important when the technology was first becoming mainstream to state this kind of nuanced philosophical opinion.
+I still think generative AI has _some_ value for us in how we can see the results of a particular mathematical process. It’s something similar to and inspired by human creation, but it's still distinctly nonhuman, so interrogating the nuances is critical to our value judgement of what it produces. This argument kinda misses the larger point in 2026, but I felt it important when the technology was first becoming mainstream to state this kind of nuanced philosophical opinion.
 
 ---
 

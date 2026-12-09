@@ -17,12 +17,8 @@ export function getDate(data: QuartzPluginData): Date | undefined {
   return data.dates?.[data.defaultDateType]
 }
 
-export function formatDate(d: Date, locale: ValidLocale = "en-US"): string {
-  return d.toLocaleDateString(locale, {
-    year: "numeric",
-    month: "short",
-    day: "2-digit",
-  })
+export function formatDate(d: Date, _locale?: string): string {
+  return d.toISOString().slice(0, 10)
 }
 
 export function Date({ date, locale }: Props) {

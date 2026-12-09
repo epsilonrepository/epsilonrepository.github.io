@@ -29,13 +29,3 @@ There's an additional moment after understanding your own consciousness of under
 Is it a coincidence that we witness art at the dawn of civilization? What if art was the spark of civilization? The realization that we are all here together is potentially a powerful one. The realization of will, that we can build something bigger together, could have been tied to this.
 
 We can never know what these cave paintings were actually for. We can only take educated guesses now. But someone had to be the first, and they had to have had a reason.
-
----
-
-#### BLOG
-
-← [Talking to myself](2025-02-19.html)\
-  \[2025-02-19\]
-
-[Work pt 1: the hot stove](2025-04-14.html) →\
-\[2025-04-14\]  

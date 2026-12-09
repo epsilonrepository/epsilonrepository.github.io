@@ -2,7 +2,6 @@
 title: "Work pt 2: I did it in spite of the evils"
 date: 2025-04-24
 ---
-
 Well I did it. My work for the semester is pretty much done. I have to study for a test but that's in a month and I think I'll be fine.
 
 What did I do? I'm not exactly sure, but a few things stook out. First, I got coffee pretty much every day. I used to not like coffee, but I started with mochas — the most un-coffee-like coffee — and I actually enjoyed it. What's more, it made me feel good. It got me focused. I guess that's what it's supposed to do, right? I'm not sure what to make of the fact that I — and it seems like many other people — need to be addicted to caffeine in order to function in our current world.

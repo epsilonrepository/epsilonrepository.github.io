@@ -13,6 +13,8 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
+    "build:custom": "npx quartz build && powershell -Command \"Copy-Item -Path 'quartz\\static\\index.html' -Destination 'public\\index.html' -Force\"",
+    "preview": "npm run build:custom && npx serve public -l 8080",
     "docs": "npx quartz build --serve -d docs",
     "check": "tsc --noEmit && npx prettier . --check",
     "format": "npx prettier . --write",

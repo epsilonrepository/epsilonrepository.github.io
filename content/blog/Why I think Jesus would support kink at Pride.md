@@ -1,7 +1,6 @@
 ---
 date: 2024-03-29
 ---
-
 A few days ago I skeeted that Jesus would support kink at Pride and I got a lot of confusion, which I don't understand it seems pretty clear to me. But ok, let me quickly convince you.
 
 First, what is kink at Pride? Well it refers to a debate of whether visible displays of kink — leather, BDSM, some furries, etc. — should be allowed at Pride celebrations. It's a question of respectability politics, if Pride is political, and about whether Pride should be family-friendly.

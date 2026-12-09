@@ -1,3 +1,346 @@
-@use "./variables.scss" as *;
+@use "./base.scss";
 
-// put your custom CSS here!
+@font-face {
+  font-family: "Roboto Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("/fonts/roboto-mono-v31-latin-regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Roboto Mono";
+  font-style: normal;
+  font-weight: 700;
+  font-display: block;
+  src: url("/fonts/roboto-mono-v31-latin-700.woff2") format("woff2");
+}
+
+/* Default & Dark Mode */
+:root:root,
+:root:root[saved-theme="dark"] {
+  /* Custom palette */
+  --primary: #ff00ae;
+  --antiprimary: #00ff51;
+  --primaryselection: #a8257f;
+  --primarylight: #ff6cd1;
+  --antiprimary2: #2bfd6d;
+  --primaryshadow: #6c1e53;
+  --link: #7bc1ff;
+  --link2: #1d83dc;
+  --linkshadow: #274864;
+  --back: #000000;
+  --front: #ffffff;
+
+  /* Override Quartz's built-in theme & font variables */
+  --light: #000000 !important;
+  --lightgray: #222222 !important;
+  --gray: #888888 !important;
+  --darkgray: #e0e0e0 !important;
+  --dark: #ffffff !important;
+  --secondary: #7bc1ff !important;
+  --tertiary: #ff00ae !important;
+  --highlight: rgba(168, 37, 127, 0.25) !important;
+  --textHighlight: #a8257f88 !important;
+
+  --headerFont: "Roboto Mono", monospace;
+  --bodyFont: "Roboto Mono", monospace;
+  --codeFont: "Roboto Mono", monospace;
+  --font-header: "Roboto Mono", monospace;
+  --font-body: "Roboto Mono", monospace;
+  --font-code: "Roboto Mono", monospace;
+}
+
+/* Light Mode */
+:root:root[saved-theme="light"] {
+  /* Custom palette (inverted surface polarity, deeper accents for contrast) */
+  --primary: #d60093;
+  --antiprimary: #009e32;
+  --primaryselection: #ff9ce0;
+  --primarylight: #ff4dc7;
+  --antiprimary2: #00c43e;
+  --primaryshadow: rgba(214, 0, 147, 0.18);
+  --link: #005bb5;
+  --link2: #003f80;
+  --linkshadow: rgba(0, 91, 181, 0.15);
+  --back: #fafafa;
+  --front: #111111;
+
+  /* Override Quartz's built-in theme & font variables */
+  --light: #fafafa !important;
+  --lightgray: #e4e4e7 !important;
+  --gray: #6e6e77 !important;
+  --darkgray: #27272a !important;
+  --dark: #111111 !important;
+  --secondary: #005bb5 !important;
+  --tertiary: #d60093 !important;
+  --highlight: rgba(214, 0, 147, 0.12) !important;
+  --textHighlight: #ff9ce088 !important;
+
+  --headerFont: "Roboto Mono", monospace;
+  --bodyFont: "Roboto Mono", monospace;
+  --codeFont: "Roboto Mono", monospace;
+  --font-header: "Roboto Mono", monospace;
+  --font-body: "Roboto Mono", monospace;
+  --font-code: "Roboto Mono", monospace;
+}
+
+::selection {
+  color: var(--front);
+  background: var(--primaryselection);
+}
+
+/* Custom scrollbar */
+* {
+  scrollbar-color: var(--front) var(--back);
+}
+*::-webkit-scrollbar {
+  width: 1vw;
+}
+*::-webkit-scrollbar-track {
+  background: var(--back);
+}
+*::-webkit-scrollbar-thumb {
+  background-color: var(--front);
+}
+
+/* All content, sidebar, and explorer links */
+a,
+a:visited,
+a.internal,
+a.internal:visited,
+a.external,
+a.external:visited {
+  color: var(--link) !important;
+  background-color: transparent !important;
+  text-decoration: none;
+  text-shadow: 0 0 5px var(--linkshadow);
+}
+
+a:hover,
+a.internal:hover,
+a.external:hover {
+  color: var(--link2) !important;
+  text-decoration: underline;
+}
+
+/* Larger sidebar title with each word on its own line */
+.page-title {
+  font-size: 2.2rem !important;
+  line-height: 1.15 !important;
+  margin: 0 0 1rem 0 !important;
+}
+
+.page-title a,
+.page-title a:visited,
+.page-title a:hover {
+  display: inline-block !important;
+  font-size: inherit !important;
+  line-height: inherit !important;
+  color: var(--primary) !important;
+  text-shadow: 0 0 5px var(--primaryshadow) !important;
+  text-decoration: none !important;
+  word-spacing: 9999px !important;
+}
+
+/* Keep the title compact on a single line in the thin mobile top bar */
+@media all and (max-width: 800px) {
+  .page-title {
+    font-size: 1.35rem !important;
+    margin: 0 !important;
+  }
+
+  .page-title a,
+  .page-title a:visited,
+  .page-title a:hover {
+    word-spacing: normal !important;
+  }
+}
+
+/* Article headings */
+article {
+  h1 {
+    font-size: 2.4rem;
+    color: var(--primary);
+    text-shadow: 0 0 5px var(--primaryshadow);
+  }
+  h2,
+  h3 {
+    color: var(--front);
+  }
+  h4 {
+    color: var(--primary);
+  }
+}
+
+body,
+h1, h2, h3, h4, h5, h6,
+p, li, a, input, button {
+  font-family: "Roboto Mono", monospace;
+}
+
+html,
+body,
+#quartz-root,
+.page {
+  background-color: var(--back) !important;
+  color: var(--front);
+}
+
+/* Widen the date column in folder/blog index lists */
+ul.section-ul li.section-li > .section {
+  grid-template-columns: 10em 3fr 1fr;
+  gap: 1rem;
+}
+
+/* Keep dates on a single line */
+ul.section-ul li.section-li > .section > .meta {
+  white-space: nowrap;
+}
+
+/* Responsive / narrow-viewport header, sidebar, and mobile drawer */
+header,
+.sidebar,
+.sidebar.left,
+.sidebar.right,
+.explorer,
+.explorer-content,
+.mobile-only,
+.search > .search-button,
+.search > .search-container > .search-space {
+  background-color: var(--back) !important;
+  color: var(--front) !important;
+}
+
+@media all and (max-width: 800px) {
+  header,
+  .sidebar.left {
+    background-color: var(--back) !important;
+  }
+}
+
+.popover {
+  background: transparent !important;
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+  padding: 1em !important;
+  max-width: calc(100vw - 1rem) !important;
+  max-height: calc(60vh - 1rem) !important;
+  box-sizing: border-box !important;
+}
+
+/* Style only the inner preview card: non-scrollable with bottom fade */
+.popover > .popover-inner {
+  position: relative !important;
+  overflow: hidden !important;
+  width: min(30rem, calc(100vw - 3rem)) !important;
+  max-height: calc(100vh - 3rem) !important;
+  box-sizing: border-box !important;
+  background-color: var(--back) !important;
+  color: var(--front) !important;
+  border: 1px solid var(--front) !important;
+  outline: none !important;
+  box-shadow: 0 0 12px var(--primaryshadow) !important;
+  padding: 0.5em 1em !important;
+}
+
+/* Smoothly fade the bottom edge into the card background */
+.popover > .popover-inner::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3.5rem;
+  background: linear-gradient(to bottom, transparent 0%, var(--back) 95%);
+  pointer-events: none;
+}
+
+/* Hide hover preview popovers on touchscreens and mobile viewports */
+@media (hover: none) and (pointer: coarse), all and (max-width: 800px) {
+  .popover {
+    display: none !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+}
+
+/* Search results & preview panes inside search modal */
+.search > .search-container > .search-space > * {
+  background-color: var(--back) !important;
+  color: var(--front) !important;
+  border-color: var(--lightgray) !important;
+}
+/* Hide the "Explorer" heading on desktop while keeping the file tree visible */
+.explorer > button.desktop-explorer,
+.explorer button.explorer-toggle h2,
+.explorer > h2 {
+  display: none !important;
+}
+
+/* Shared layout & box geometry for both folder rows and regular note links */
+.explorer .folder-container,
+.explorer-ul li > a {
+  display: flex !important;
+  align-items: center !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  padding: 0.4rem 0.5rem !important;
+  border-radius: 4px !important;
+  line-height: 1.2 !important;
+  transition: background-color 0.15s ease, color 0.15s ease !important;
+}
+
+/* Vertically center folder inner elements */
+.explorer .folder-container > div {
+  display: flex !important;
+  align-items: center !important;
+}
+
+.explorer .folder-button,
+.explorer .folder-title,
+.explorer .folder-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  line-height: 1.2 !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+/* Match typography & color between folder titles and regular note links */
+.explorer .folder-title,
+.explorer .folder-button,
+.explorer-ul li > a {
+  font-size: 0.95rem !important;
+  font-weight: 600 !important;
+  color: var(--link) !important;
+  text-shadow: 0 0 5px var(--linkshadow) !important;
+  text-decoration: none !important;
+}
+
+/* Offset regular links slightly on the left to match the folder arrow's width */
+.explorer-ul li > a {
+  padding-left: calc(0.5rem + 18px) !important;
+}
+
+/* Unified hover state for folders (including their inner title/button) and note links */
+.explorer .folder-container:hover,
+.explorer-ul li > a:hover {
+  background-color: var(--lightgray) !important;
+  color: var(--link2) !important;
+  text-decoration: none !important;
+}
+
+.explorer .folder-container:hover .folder-title,
+.explorer .folder-container:hover .folder-button {
+  color: var(--link2) !important;
+}
+
+/* Active / current page highlight (applies to both active notes and active folder notes) */
+.explorer-ul li > a.active,
+.explorer .folder-container:has(> div > a.active) .folder-title {
+  color: var(--front) !important;
+  font-weight: 600 !important;
+  text-shadow: 0 0 5px var(--primaryshadow) !important;
+}

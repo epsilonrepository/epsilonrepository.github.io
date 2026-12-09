@@ -2,7 +2,6 @@
 date: 2026-03-15
 title: What took so long?
 ---
-
 So, it's been a while, huh. What took so long? (ha that's the title of the thing get it). Well you won't be surprised to hear that I am depressed. I'm less depressed than I've been in the past, so don't worry. It's just a general malaise that I have to work through.
 
 But also I think it's just a general indecisiveness that I've been dealing with that has prevented me from doing things. It's kind of addicting to see yourself drift further and further away from other people. I'm not sure why though. Sartre has this idea called "the look" where the presence of another person causes one to look at themself as an object (rather than purely a subject) through what they imagine their gaze to be, which can be distressing. I thought this was just a cope for social anxiety (which I have believe it or not) but I actually think he was on to something.
