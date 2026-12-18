@@ -1,0 +1,22 @@
+{
+  "name": "quartz-date-toggle",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./components": "./index.js"
+  },
+  "scripts": {
+    "build": "echo No build step needed"
+  },
+  "quartz": {
+    "category": ["component"],
+    "components": {
+      "DateToggle": {
+        "defaultPosition": "left",
+        "defaultPriority": 60
+      }
+    }
+  }
+}

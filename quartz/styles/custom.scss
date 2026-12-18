@@ -61,7 +61,7 @@
   --antiprimary2: #00c43e;
   --primaryshadow: rgba(214, 0, 147, 0.18);
   --link: #005bb5;
-  --link2: #003f80;
+  --link2: #479cf0;
   --linkshadow: rgba(0, 91, 181, 0.15);
   --back: #fafafa;
   --front: #111111;
@@ -330,6 +330,7 @@ header,
   background-color: var(--lightgray) !important;
   color: var(--link2) !important;
   text-decoration: none !important;
+  cursor: pointer !important;
 }
 
 .explorer .folder-container:hover .folder-title,

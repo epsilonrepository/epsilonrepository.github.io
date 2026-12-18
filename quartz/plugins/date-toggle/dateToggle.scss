@@ -1,0 +1,22 @@
+#date-mode-toggle {
+  background: transparent;
+  border: 1px solid var(--lightgray);
+  border-radius: 4px;
+  color: var(--darkgray);
+  cursor: pointer;
+  font-family: var(--codeFont);
+  font-size: 0.78rem;
+  line-height: 1;
+  padding: 0.35rem 0.5rem;
+  transition: color 0.15s ease, border-color 0.15s ease;
+
+  &:hover {
+    color: var(--dark);
+    border-color: var(--gray);
+  }
+}
+
+html[data-date-mode="custom"] #date-mode-toggle {
+  color: var(--secondary);
+  border-color: var(--secondary);
+}

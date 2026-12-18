@@ -261,6 +261,10 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: ./quartz/plugins/date-toggle
+    enabled: true
+    options: {}
+    order: 60
 layout:
   groups:
     toolbar:
