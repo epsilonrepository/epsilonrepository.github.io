@@ -10,7 +10,7 @@
     },
     "date-toggle": {
       "source": "./quartz/plugins/date-toggle",
-      "resolved": "C:\\Users\\ewelc\\Documents\\my-quartz-notes\\epsilonrepository.github.io\\quartz\\plugins\\date-toggle",
+      "resolved": "./quartz/plugins/date-toggle",
       "commit": "local",
       "installedAt": "2026-12-18T03:52:03.650Z"
     }

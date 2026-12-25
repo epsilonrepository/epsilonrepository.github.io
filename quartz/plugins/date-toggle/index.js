@@ -103,6 +103,9 @@ const script = `
 
     if (!panel || !trigger || !popover || !dateBtn) return;
 
+    if (trigger.dataset.bound === "true") return;
+    trigger.dataset.bound = "true";
+
     // Place the settings panel where .darkmode was, then move .darkmode inside
     if (themeSlot && !themeSlot.querySelector(".darkmode")) {
       const darkmodeBtn = document.querySelector(".darkmode");
@@ -159,6 +162,12 @@ const script = `
 
   document.addEventListener("nav", setupSettingsPanel);
   document.addEventListener("render", setupSettingsPanel);
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", setupSettingsPanel);
+  } else {
+    setupSettingsPanel();
+  }
 })();
 `
 

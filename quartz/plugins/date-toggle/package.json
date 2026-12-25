@@ -8,7 +8,7 @@
     "./components": "./index.js"
   },
   "scripts": {
-    "build": "echo No build step needed"
+    "build": "node -e \"\""
   },
   "quartz": {
     "category": ["component"],

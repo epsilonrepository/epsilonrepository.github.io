@@ -262,7 +262,7 @@ plugins:
       exportPadding: 20
     order: 50
   - source: ./quartz/plugins/date-toggle
-    enabled: true
+    enabled: false
     options: {}
     order: 60
 layout:
